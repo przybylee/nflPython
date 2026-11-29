@@ -45,7 +45,7 @@ coefficient_table = (
             "coefficient": model_linear.coef_,
         }
         )
-        .sort_values(by="coefficient", ascending=False) 
+        #.sort_values(by="coefficient", ascending=False) 
         #.reset_index(drop = True)
     )
 
