@@ -4,7 +4,7 @@
 
 ## What this skeleton includes
 
-- A `data/` module with a helper that uses [`nfl_data_py`](https://pypi.org/project/nfl-data-py/) to load historical NFL scores.
+- A `data/` module with a helper that uses [`nflreadpy`](https://github.com/nflverse/nflreadpy) to load historical NFL scores.
 - A `models/` directory with simple regression model helpers for winner prediction experiments.
 
 ## Project layout

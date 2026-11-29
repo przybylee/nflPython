@@ -4,7 +4,7 @@ name = "nflpython"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
-    "nfl-data-py>=0.3.0,<1.0.0",
+    "nflreadpy",
     "numpy>=2.5.4",
     "pandas>=2.0.0",
     "scikit-learn>=1.4.0",
