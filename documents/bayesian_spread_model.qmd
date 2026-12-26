@@ -1,0 +1,67 @@
+---
+title: "Spread of NFL Games"
+author: "Lee Przybylski"
+date: today
+format:
+  pdf:
+    toc: true
+    toc-depth: 1
+    number-sections: true
+bibliography: /Users/lprzybylski/Projects/personal_utilities/references.bib
+
+header-includes:
+  - \usepackage{amsmath}
+  - \usepackage{amssymb}
+  - \usepackage{amsthm}
+  - \usepackage{amsrefs}
+  - \usepackage{caption}
+  - \captionsetup[figure]{justification=centering,singlelinecheck=false}
+  
+  - \setcounter{secnumdepth}{2}
+  
+  - \newtheorem{theorem}{Theorem}
+  
+  - \newcommand{\R}{\mathbb{R}}
+  - \newcommand{\N}{\mathbb{N}}
+  - \newcommand{\var}{\text{var}}
+  - \newcommand{\cov}{\text{cov}}
+  - \newcommand{\Exp}{\mathbb{E}}
+  - \newcommand{\Prob}{\mathbb{P}}
+  - \newcommand{\simind}{\overset{\text{ind}}{\sim}}
+  - \newcommand{\simiid}{\overset{\text{iid}}{\sim}}
+  
+  - \DeclareMathOperator{\diag}{diag}
+  
+  - \newcommand{\walk}{\text{BB}}
+  - \newcommand{\strikeout}{\text{K}}
+  - \newcommand{\hitbypitch}{\text{HBP}}
+  - \newcommand{\atbat}{\text{AB}}
+  - \newcommand{\plateappearance}{\text{PA}}
+  - \newcommand{\hit}[1]{\text{H#1}}
+  
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Frequentist vs Bayesian
+
+In previous work, we have used basic linear regression to estimate the spread 
+of hypothetical NFL matchups.  This is done by assigning an intercept to 
+represent each team's effect and 1 additional intercept to account for home
+field advantage (assumed to be uniform for all teams).  The spread of game $i$ 
+is represented as
+
+\begin{equation}
+  {y}_i = \beta_{\text{home}[i]} - \beta_{\text{away}[i]} + \beta_{J+1} + \varepsilon_i, 
+\end{equation}
+
+
+<!-- # References
+
+---
+nocite: |
+  @casella20221statistical
+  @fraley2012mclust
+--- -->
